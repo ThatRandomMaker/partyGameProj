@@ -1,2 +1,1 @@
-# partyGameProj
-
+scrapped
